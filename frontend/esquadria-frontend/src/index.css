@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+
+@theme {
+  --font-sans: 'Geist', sans-serif;
+  --color-brand-purple: #8d0de3;
+  --color-brand-charcoal: #131313;
+  --color-brand-surface: #201f1f;
+  --color-brand-border: #353534;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--color-brand-charcoal);
+  color: #fff;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+}
+
+/* Subtle glow for the primary button */
+.glow-purple {
+  box-shadow: 0 0 20px rgba(141, 13, 227, 0.3);
+  transition: all 0.3s ease;
+}
+.glow-purple:hover {
+  box-shadow: 0 0 30px rgba(141, 13, 227, 0.5);
+  transform: translateY(-1px);
+}
+
+/* Custom scrollbar for dark mode */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-brand-charcoal);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-border);
+  border-radius: 4px;
+}
