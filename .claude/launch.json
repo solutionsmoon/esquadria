@@ -4,7 +4,7 @@
     {
       "name": "esquadria-frontend",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev", "--prefix", "frontend/esquadria-frontend"],
+      "runtimeArgs": ["run", "dev", "--prefix", "esquadria-fe"],
       "port": 5173
     }
   ]
